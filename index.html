@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naturaleza y tamaño de la empresa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Organización Industrial · Proyecto Interactivo</span>
+      <h1>Naturaleza y tamaño de la empresa</h1>
+      <p class="hero-text">
+        Análisis del Capítulo 2 aplicado al caso de Mercado Libre, con visualización del punto óptimo de integración entre costos de transacción y costos de coordinación.
+      </p>
+      <div class="hero-tags">
+        <span>Coase</span>
+        <span>Williamson</span>
+        <span>Integración vertical</span>
+        <span>GitHub Pages</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="card section-block">
+      <h2>1. Planteamiento del problema</h2>
+      <p>
+        Si el mercado coordina mediante precios, entonces surge una pregunta central: ¿por qué existen las empresas? La respuesta de Coase es que usar el mercado no es gratis. Buscar proveedores, negociar y vigilar el cumplimiento genera costos de transacción. Frente a eso, la empresa aparece como una forma de coordinación interna basada en jerarquías, órdenes y contratos internos.
+      </p>
+      <p>
+        Sin embargo, crecer también tiene un costo. Cuando la empresa integra demasiadas actividades, aumentan los costos de coordinación: más jefaturas, más burocracia, más control interno y mayor dificultad para tomar decisiones. Por eso, el tamaño de la empresa no debe ser ni mínimo ni infinito, sino aquel que minimiza el costo total.
+      </p>
+      <div class="formula-box">
+        <div>
+          <strong>Idea central:</strong>
+          <p>La empresa crece mientras organizar internamente sea más barato que usar el mercado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card section-block">
+      <h2>2. Dominio teórico</h2>
+      <div class="two-col">
+        <article>
+          <h3>Empresa como alternativa al mercado</h3>
+          <p>
+            En la visión neoclásica tradicional, la empresa era tratada como una “caja negra”: entran insumos, salen productos. Coase rompe esa idea y muestra que la empresa existe porque evita parte de los costos de transar en el mercado.
+          </p>
+        </article>
+        <article>
+          <h3>Costos de transacción</h3>
+          <ul>
+            <li>Búsqueda de información sobre precios, calidades y proveedores.</li>
+            <li>Negociación y redacción de contratos.</li>
+            <li>Vigilancia del cumplimiento y resolución de conflictos.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Costos de coordinación</h3>
+          <ul>
+            <li>Mayor burocracia interna.</li>
+            <li>Más supervisión y control.</li>
+            <li>Menor flexibilidad y lentitud en la toma de decisiones.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Punto óptimo de integración</h3>
+          <p>
+            El nivel óptimo de integración vertical se alcanza cuando la suma de los costos de transacción y de coordinación es mínima. Antes de ese punto conviene integrar; después de ese punto conviene usar el mercado.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card section-block full-width">
+      <h2>3. Caso real aplicado: Mercado Libre</h2>
+      <p>
+        El material del curso presenta a Mercado Libre como ejemplo de integración vertical. Su núcleo es la plataforma digital, pero alrededor de ella incorpora actividades que antes podía dejar al mercado. Hacia atrás, integra pagos mediante Mercado Pago; hacia adelante, integra distribución y entrega mediante Mercado Envíos.
+      </p>
+      <div class="case-grid">
+        <div class="case-item">
+          <h3>Núcleo</h3>
+          <p><strong>Mercado Libre</strong></p>
+          <p>La plataforma coordina oferta, demanda e información entre vendedores y compradores.</p>
+        </div>
+        <div class="case-item">
+          <h3>Integración hacia atrás</h3>
+          <p><strong>Mercado Pago</strong></p>
+          <p>Reduce fricciones de pago, riesgo de incumplimiento y problemas de confianza entre las partes.</p>
+        </div>
+        <div class="case-item">
+          <h3>Integración hacia adelante</h3>
+          <p><strong>Mercado Envíos</strong></p>
+          <p>Disminuye fallas logísticas, mejora trazabilidad y estandariza la experiencia final del cliente.</p>
+        </div>
+      </div>
+      <h3>Análisis económico del caso</h3>
+      <p>
+        Mercado Libre no integra por capricho. Integra porque en ciertos puntos de la cadena los costos de usar terceros pueden ser altos: fallas de pago, entregas tardías, problemas de información o incumplimientos. Al internalizar pagos y logística, la empresa reduce esos costos de transacción. No obstante, esta decisión también exige más coordinación interna, más inversión y más estructura organizacional. Por eso su crecimiento se entiende mejor como una búsqueda de equilibrio entre mercado y jerarquía.
+      </p>
+      <div class="highlight">
+        <strong>Conclusión del caso:</strong>
+        Mercado Libre ilustra que la integración vertical es conveniente cuando reduce incertidumbre, fallas de coordinación externa y riesgos de cumplimiento más de lo que encarece la administración interna.
+      </div>
+    </section>
+
+    <section class="card section-block full-width">
+      <div class="sim-header">
+        <div>
+          <h2>4. Simulador interactivo del punto óptimo</h2>
+          <p>
+            Ajusta los parámetros y observa cómo cambian las curvas. El objetivo es identificar el nivel de integración donde el costo total es mínimo.
+          </p>
+        </div>
+        <button id="resetBtn" class="btn-secondary">Restablecer valores</button>
+      </div>
+
+      <div class="sim-layout">
+        <div class="controls">
+          <label>
+            Intensidad inicial de costos de transacción
+            <input type="range" id="ctBase" min="20" max="140" value="100" />
+            <span id="ctBaseValue">100</span>
+          </label>
+
+          <label>
+            Velocidad de caída de costos de transacción
+            <input type="range" id="ctSlope" min="0.4" max="2.4" step="0.1" value="1.2" />
+            <span id="ctSlopeValue">1.2</span>
+          </label>
+
+          <label>
+            Costos base de coordinación
+            <input type="range" id="ccBase" min="0" max="50" value="10" />
+            <span id="ccBaseValue">10</span>
+          </label>
+
+          <label>
+            Intensidad de aumento de coordinación
+            <input type="range" id="ccCurve" min="0.2" max="2.2" step="0.1" value="0.9" />
+            <span id="ccCurveValue">0.9</span>
+          </label>
+
+          <label>
+            Grado de integración analizado
+            <input type="range" id="integration" min="0" max="100" value="50" />
+            <span id="integrationValue">50%</span>
+          </label>
+        </div>
+
+        <div class="chart-panel">
+          <canvas id="costCanvas" width="760" height="420" aria-label="Gráfico de costos"></canvas>
+          <div class="legend">
+            <span><i class="dot dot-blue"></i> Costos de transacción</span>
+            <span><i class="dot dot-red"></i> Costos de coordinación</span>
+            <span><i class="dot dot-green"></i> Costo total</span>
+            <span><i class="dot dot-gold"></i> Integración seleccionada</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-card">
+          <span class="result-label">CT en nivel elegido</span>
+          <strong id="ctSelected">0</strong>
+        </div>
+        <div class="result-card">
+          <span class="result-label">CC en nivel elegido</span>
+          <strong id="ccSelected">0</strong>
+        </div>
+        <div class="result-card emphasis">
+          <span class="result-label">Costo total en nivel elegido</span>
+          <strong id="totalSelected">0</strong>
+        </div>
+        <div class="result-card emphasis-2">
+          <span class="result-label">Punto óptimo estimado</span>
+          <strong id="optimalPoint">0%</strong>
+        </div>
+      </div>
+
+      <div class="explanation" id="interpretation"></div>
+    </section>
+
+    <section class="card section-block">
+      <h2>5. Conclusiones</h2>
+      <ol>
+        <li>La empresa no reemplaza completamente al mercado; surge porque en muchos casos coordinar internamente es menos costoso que transar externamente.</li>
+        <li>El crecimiento de una firma no es ilimitado, ya que al aumentar la integración también aumentan los costos de coordinación.</li>
+        <li>El tamaño óptimo se alcanza en el punto donde la suma de costos de transacción y costos de coordinación es mínima.</li>
+        <li>El caso de Mercado Libre muestra que integrar pagos y logística puede ser eficiente cuando reduce incertidumbre, fallas de cumplimiento y problemas de información.</li>
+        <li>La decisión correcta no es “integrar todo” ni “comprar todo afuera”, sino elegir el nivel de integración que minimice el costo total.</li>
+      </ol>
+    </section>
+
+    <section class="card section-block">
+      <h2>6. Referencias usadas</h2>
+      <ul class="refs">
+        <li>Material de clases: “Naturaleza y tamaño de la empresa: mercados, jerarquías y costos”.</li>
+        <li>Texto base del curso: capítulo 2, “Naturaleza y ámbito de la empresa”.</li>
+        <li>Autores centrales: Ronald Coase y Oliver Williamson.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Proyecto listo para publicar en GitHub Pages.</p>
+      <p>Archivos incluidos: index.html, styles.css, script.js y README.md</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
